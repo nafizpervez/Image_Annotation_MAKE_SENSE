@@ -34,7 +34,7 @@ https://user-images.githubusercontent.com/26109316/193255987-2d01c549-48c3-41ae-
 
 ```bash
 # clone repository
-git clone https://github.com/SkalskiP/make-sense.git
+git clone https://github.com/nafizpervez/Image_Annotation_MAKE_SENSE
 
 # navigate to main dir
 cd make-sense
@@ -119,14 +119,6 @@ We don't store your images, because we don't send them anywhere in the first pla
 
 If you are just starting your adventure with deep learning and would like to learn and create something cool along the way, [makesense.ai][1] can help you with that. Leverage our bounding box labeling functionality to prepare a data set and use it to train your first state-of-the-art object detection model. Follow [instructions][12] and [examples][13] but most importantly, free your creativity.
 
-
-## 🏆 Contribution
-
-<p align="center"> 
-    <a href="https://github.com/SkalskiP/make-sense/graphs/contributors">
-      <img src="https://contrib.rocks/image?repo=SkalskiP/make-sense" />
-    </a>
-</p>
 
 ## 💬 Citation
 
